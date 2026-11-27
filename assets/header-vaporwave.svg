@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Lucas Monteiro — QA Engineer">
+  <defs>
+    <!-- Sky: deep night purple fading into a hot magenta/orange horizon -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d0221"/>
+      <stop offset="45%" stop-color="#261447"/>
+      <stop offset="75%" stop-color="#6b1e6e"/>
+      <stop offset="100%" stop-color="#ff3f8e"/>
+    </linearGradient>
+    <!-- Floor under the horizon -->
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a0845"/>
+      <stop offset="100%" stop-color="#0d0221"/>
+    </linearGradient>
+    <!-- Retro sun -->
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffb96"/>
+      <stop offset="45%" stop-color="#ffb347"/>
+      <stop offset="100%" stop-color="#ff2e88"/>
+    </linearGradient>
+    <!-- Chrome title -->
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#b7f3ff"/>
+      <stop offset="50%" stop-color="#3b1f6e"/>
+      <stop offset="56%" stop-color="#ff71ce"/>
+      <stop offset="100%" stop-color="#fffb96"/>
+    </linearGradient>
+    <filter id="neonPink" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feFlood flood-color="#ff71ce" flood-opacity="0.9"/>
+      <feComposite in2="b" operator="in" result="glow"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="neonCyan" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feFlood flood-color="#01cdfe" flood-opacity="0.9"/>
+      <feComposite in2="b" operator="in" result="glow"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sunGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <!-- Stripes cut out of the lower half of the sun -->
+    <mask id="sunStripes">
+      <rect x="0" y="0" width="1200" height="360" fill="#fff"/>
+      <rect x="440" y="168" width="320" height="4" fill="#000"/>
+      <rect x="440" y="182" width="320" height="6" fill="#000"/>
+      <rect x="440" y="198" width="320" height="8" fill="#000"/>
+      <rect x="440" y="215" width="320" height="10" fill="#000"/>
+      <rect x="440" y="233" width="320" height="12" fill="#000"/>
+    </mask>
+    <clipPath id="aboveHorizon"><rect x="0" y="0" width="1200" height="245"/></clipPath>
+    <clipPath id="belowHorizon"><rect x="0" y="245" width="1200" height="115"/></clipPath>
+    <!-- CRT scanlines -->
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .title { font-family: 'Arial Black', 'Helvetica Neue', Impact, sans-serif; font-weight: 900; letter-spacing: 6px; }
+    .mono  { font-family: 'Courier New', 'DejaVu Sans Mono', monospace; font-weight: 700; }
+    .star  { animation: twinkle 3s ease-in-out infinite; }
+    .s2 { animation-delay: .7s; } .s3 { animation-delay: 1.4s; } .s4 { animation-delay: 2.1s; }
+    @keyframes twinkle { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+    .blink { animation: blink 1.2s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .flicker { animation: flicker 6s linear infinite; }
+    @keyframes flicker { 0%,19%,21%,62%,64%,100% { opacity: 1; } 20%,63% { opacity: .55; } }
+  </style>
+
+  <!-- Sky -->
+  <rect width="1200" height="245" fill="url(#sky)"/>
+
+  <!-- Stars -->
+  <g fill="#ffffff">
+    <circle class="star"    cx="80"   cy="40"  r="1.6"/>
+    <circle class="star s2" cx="190"  cy="95"  r="1.2"/>
+    <circle class="star s3" cx="300"  cy="30"  r="1.8"/>
+    <circle class="star s4" cx="390"  cy="120" r="1.1"/>
+    <circle class="star s2" cx="840"  cy="50"  r="1.5"/>
+    <circle class="star"    cx="930"  cy="110" r="1.2"/>
+    <circle class="star s3" cx="1040" cy="35"  r="1.8"/>
+    <circle class="star s4" cx="1130" cy="90"  r="1.3"/>
+    <circle class="star s3" cx="700"  cy="22"  r="1.2"/>
+    <circle class="star s2" cx="520"  cy="60"  r="1"/>
+  </g>
+
+  <!-- Sun -->
+  <g clip-path="url(#aboveHorizon)">
+    <circle cx="600" cy="175" r="118" fill="#ff2e88" opacity=".55" filter="url(#sunGlow)"/>
+    <circle cx="600" cy="175" r="110" fill="url(#sun)" mask="url(#sunStripes)"/>
+  </g>
+
+  <!-- Wireframe mountains -->
+  <g clip-path="url(#aboveHorizon)" stroke-linejoin="round">
+    <polygon points="0,245 90,170 170,215 260,150 360,245" fill="#1a0b2e" stroke="#01cdfe" stroke-width="1.5" opacity=".95"/>
+    <polygon points="840,245 930,160 1010,205 1100,140 1200,200 1200,245" fill="#1a0b2e" stroke="#01cdfe" stroke-width="1.5" opacity=".95"/>
+  </g>
+
+  <!-- Floor -->
+  <rect y="245" width="1200" height="115" fill="url(#floor)"/>
+
+  <!-- Perspective grid: vertical lines to the vanishing point -->
+  <g clip-path="url(#belowHorizon)" stroke="#ff71ce" stroke-width="1.4" opacity=".85">
+    <line x1="600" y1="245" x2="-1800" y2="360"/>
+    <line x1="600" y1="245" x2="-1200" y2="360"/>
+    <line x1="600" y1="245" x2="-700"  y2="360"/>
+    <line x1="600" y1="245" x2="-300"  y2="360"/>
+    <line x1="600" y1="245" x2="0"     y2="360"/>
+    <line x1="600" y1="245" x2="200"   y2="360"/>
+    <line x1="600" y1="245" x2="400"   y2="360"/>
+    <line x1="600" y1="245" x2="600"   y2="360"/>
+    <line x1="600" y1="245" x2="800"   y2="360"/>
+    <line x1="600" y1="245" x2="1000"  y2="360"/>
+    <line x1="600" y1="245" x2="1200"  y2="360"/>
+    <line x1="600" y1="245" x2="1500"  y2="360"/>
+    <line x1="600" y1="245" x2="1900"  y2="360"/>
+    <line x1="600" y1="245" x2="2400"  y2="360"/>
+    <line x1="600" y1="245" x2="3000"  y2="360"/>
+  </g>
+  <!-- Perspective grid: horizontal lines rolling toward the viewer -->
+  <g clip-path="url(#belowHorizon)" stroke="#ff71ce" stroke-width="1.4">
+    <line x1="0" x2="1200" y1="245" y2="245">
+      <animate attributeName="y1" values="245;360" dur="3s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 1"/>
+      <animate attributeName="y2" values="245;360" dur="3s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 1"/>
+    </line>
+    <line x1="0" x2="1200" y1="245" y2="245">
+      <animate attributeName="y1" values="245;360" dur="3s" begin="-0.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 1"/>
+      <animate attributeName="y2" values="245;360" dur="3s" begin="-0.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 1"/>
+    </line>
+    <line x1="0" x2="1200" y1="245" y2="245">
+      <animate attributeName="y1" values="245;360" dur="3s" begin="-1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 1"/>
+      <animate attributeName="y2" values="245;360" dur="3s" begin="-1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 1"/>
+    </line>
+    <line x1="0" x2="1200" y1="245" y2="245">
+      <animate attributeName="y1" values="245;360" dur="3s" begin="-1.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 1"/>
+      <animate attributeName="y2" values="245;360" dur="3s" begin="-1.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 1"/>
+    </line>
+    <line x1="0" x2="1200" y1="245" y2="245">
+      <animate attributeName="y1" values="245;360" dur="3s" begin="-2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 1"/>
+      <animate attributeName="y2" values="245;360" dur="3s" begin="-2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 1"/>
+    </line>
+    <line x1="0" x2="1200" y1="245" y2="245">
+      <animate attributeName="y1" values="245;360" dur="3s" begin="-2.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 1"/>
+      <animate attributeName="y2" values="245;360" dur="3s" begin="-2.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 1"/>
+    </line>
+  </g>
+  <!-- Horizon glow line -->
+  <line x1="0" y1="245" x2="1200" y2="245" stroke="#01cdfe" stroke-width="2" filter="url(#neonCyan)"/>
+
+  <!-- Title -->
+  <g class="flicker">
+    <text class="title" x="600" y="118" text-anchor="middle" font-size="68" fill="url(#chrome)" stroke="#2a0845" stroke-width="2" paint-order="stroke" filter="url(#neonPink)">LUCAS MONTEIRO</text>
+  </g>
+  <text class="mono" x="600" y="160" text-anchor="middle" font-size="22" fill="#01cdfe" letter-spacing="8" filter="url(#neonCyan)">ＱＡ ＥＮＧＩＮＥＥＲ</text>
+  <rect x="250" y="282" width="700" height="34" rx="6" fill="#0d0221" opacity=".88" stroke="#01cdfe" stroke-width="1.5"/>
+  <text class="mono" x="600" y="305" text-anchor="middle" font-size="16" fill="#fffb96" letter-spacing="3">PLAYWRIGHT · TYPESCRIPT · SELENIUM · JAVA · CI/CD</text>
+
+  <!-- Corner HUD -->
+  <text class="mono" x="24" y="30" font-size="13" fill="#05ffa1">● REC</text>
+  <text class="mono blink" x="1176" y="30" text-anchor="end" font-size="13" fill="#05ffa1">PLAY ▶</text>
+  <text class="mono" x="1176" y="345" text-anchor="end" font-size="12" fill="#b967ff">RECIFE · BR · 1984</text>
+
+  <!-- CRT scanlines over everything -->
+  <rect width="1200" height="360" fill="url(#scan)" pointer-events="none"/>
+</svg>
