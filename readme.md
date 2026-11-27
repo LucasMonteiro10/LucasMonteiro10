@@ -18,10 +18,10 @@
 <!-- Social Links -->
 <p align="center">
   <a href="https://www.linkedin.com/in/lucas-monteiro-vilela/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-1a0b2e?style=for-the-badge&logo=linkedin&logoColor=01cdfe&labelColor=1a0b2e" alt="LinkedIn" />
+    <img src="assets/badges/linkedin.svg" alt="LinkedIn" />
   </a>&nbsp;
   <a href="https://github.com/LucasMonteiro10" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-1a0b2e?style=for-the-badge&logo=github&logoColor=ff71ce&labelColor=1a0b2e" alt="GitHub" />
+    <img src="assets/badges/github.svg" alt="GitHub" />
   </a>
 </p>
 
@@ -54,18 +54,18 @@ const lucasMonteiro = {
 ## 📼 `> tech_stack`
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Playwright-2a0845?style=for-the-badge&logoColor=ff71ce" alt="Playwright" />
-  <img src="https://img.shields.io/badge/TypeScript-2a0845?style=for-the-badge&logo=typescript&logoColor=01cdfe" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Selenium-2a0845?style=for-the-badge&logo=selenium&logoColor=05ffa1" alt="Selenium" />
-  <img src="https://img.shields.io/badge/Java-2a0845?style=for-the-badge&logo=openjdk&logoColor=fffb96" alt="Java" />
-  <img src="https://img.shields.io/badge/Cucumber-2a0845?style=for-the-badge&logo=cucumber&logoColor=05ffa1" alt="Cucumber" />
+  <img src="assets/badges/playwright.svg" alt="Playwright" />
+  <img src="assets/badges/typescript.svg" alt="TypeScript" />
+  <img src="assets/badges/selenium.svg" alt="Selenium" />
+  <img src="assets/badges/java.svg" alt="Java" />
+  <img src="assets/badges/cucumber.svg" alt="Cucumber" />
   <br>
-  <img src="https://img.shields.io/badge/Postman-2a0845?style=for-the-badge&logo=postman&logoColor=ff71ce" alt="Postman" />
-  <img src="https://img.shields.io/badge/JMeter-2a0845?style=for-the-badge&logo=apachejmeter&logoColor=fffb96" alt="JMeter" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2a0845?style=for-the-badge&logo=githubactions&logoColor=01cdfe" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Jenkins-2a0845?style=for-the-badge&logo=jenkins&logoColor=ff71ce" alt="Jenkins" />
-  <img src="https://img.shields.io/badge/Git-2a0845?style=for-the-badge&logo=git&logoColor=fffb96" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-2a0845?style=for-the-badge&logo=linux&logoColor=01cdfe" alt="Linux" />
+  <img src="assets/badges/postman.svg" alt="Postman" />
+  <img src="assets/badges/jmeter.svg" alt="JMeter" />
+  <img src="assets/badges/github-actions.svg" alt="GitHub Actions" />
+  <img src="assets/badges/jenkins.svg" alt="Jenkins" />
+  <img src="assets/badges/git.svg" alt="Git" />
+  <img src="assets/badges/linux.svg" alt="Linux" />
 </p>
 
 <br>
@@ -83,7 +83,7 @@ const lucasMonteiro = {
 </p>
 <p align="center">
   <a href="https://github.com/LucasMonteiro10?tab=repositories" target="_blank">
-    <img alt="Todos os repositórios" src="https://img.shields.io/badge/Todos_os_reposit%C3%B3rios-1a0b2e?style=for-the-badge&logo=github&logoColor=ff71ce"/>
+    <img src="assets/badges/repositorios.svg" alt="Todos os repositórios" />
   </a>
 </p>
 
